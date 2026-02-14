@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Днём Святого Валентина ❤️</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/app.js" defer></script>
+</head>
+
+<body>
+    <div class="animate__animated animate__fadeInDown">
+        <div class="app-container">
+            <!-- Экран 1: приветствие (1000113915.jpg) -->
+            <div class="screen active" id="screen1">
+                <div class="card" style="text-align: center;">
+                    <h1>❤️ Привет, любимая ❤️</h1>
+                    <p style="font-size: 1.5rem; margin: 24px 0 10px; color: #b82b52;">Я сделал это специально для тебя!
+                    </p>
+                    <div style="font-size: 2.6rem; line-height: 1.4;">🥰 💝</div>
+                    <p
+                        style="font-size: 1.3rem; margin: 25px 0 20px; background: #ffe1e9; padding: 18px; border-radius: 60px;">
+                        Пройди мини-игру, чтобы открыть свои сюрпризы
+                    </p>
+                    <button id="startGameBtn">Начать игру →</button>
+                </div>
+            </div>
+
+            <!-- Экран 2: найди все пары (1000113917.jpg) -->
+            <div class="screen" id="screen2">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <h2>Найди все пары!</h2>
+                    <span class="moves" id="movesDisplay">Ходы: 0</span>
+                </div>
+                <div class="memory-grid" id="memoryGrid"></div>
+                <button class="secondary-btn" id="resetMemoryBtn" style="margin-top: 5px;">🔄 Перемешать</button>
+                <div style="text-align: right; font-size: 1.2rem; margin-top: 8px;" id="memoryStatus"></div>
+            </div>
+            <!-- Экран 3: Почему я тебя люблю (1000113916.jpg) -->
+            <div class="screen" id="screen3">
+                <h2>❤️ Почему я тебя люблю</h2>
+                <p style="font-size: 1.1rem; color: #9e3e59;">Нажми на каждое сердечко</p>
+                <div class="reasons-list" id="reasonsContainer">
+                    <!-- динамически из JS, но продублируем на всякий случай -->
+                </div>
+                <div class="reason-reveal" id="reasonPreview">✨ нажми причину сверху ✨</div>
+                <div class="future-box" id="futureBox">
+                    ❤️ Наше будущее<br>
+                    <span class="small-note">Я хочу провести его с тобой</span>
+                </div>
+                <button id="toFinalBtn" style="margin-top: 8px;">Далее →</button>
+            </div>
+
+            <!-- Экран 4: финал (1000113918.jpg) -->
+            <div class="screen" id="screen4">
+                <div class="final-message">
+                    <h1 style="font-size: 2.2rem;">💞 С Днём Святого Валентина! 💞</h1>
+                    <p style="font-size: 1.5rem; margin: 20px 0;">Ты — самое лучшее, что случилось в моей жизни.</p>
+                    <p style="font-size: 1.3rem;">Каждый день рядом с тобой — это настоящее счастье. Спасибо за каждое
+                        мгновение, за каждую улыбку и за то, что ты просто есть рядом.</p>
+                    <div style="font-size: 3rem; margin: 25px 0 10px;">❤️❤️❤️</div>
+                    <p style="font-size: 2rem; font-weight: 700;">Я тебя очень люблю!</p>
+                </div>
+                <div class="footer-buttons">
+                    <button class="secondary-btn" id="restartBtn1">🎮 Сначала</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
